@@ -4,7 +4,6 @@ import Head from 'next/head'
 import { Projects } from '../../components/Projects/Projects'
 
 const TITLES = {
-  sapui5: 'Proyectos SAP UI5',
   react: 'Proyectos React',
   nextjs: 'Proyectos Next.js',
 }

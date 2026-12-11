@@ -6,7 +6,6 @@ import { useTranslation } from 'react-i18next'
 import { getDataUrl } from '../../utils/publicUrl'
 
 const CATEGORIES = [
-  { id: 'sapui5', label: 'SAP UI5' },
   { id: 'react', label: 'React' },
   { id: 'nextjs', label: 'Next.js' },
 ]
